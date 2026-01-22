@@ -1,0 +1,57 @@
+# Projeto ETL em Python
+
+## 📌 Objetivo
+Este projeto foi desenvolvido como parte de um desafio prático de **Ciência de Dados**.  
+O objetivo é demonstrar o fluxo **ETL (Extract, Transform, Load)** utilizando Python, criando mensagens personalizadas para usuários fictícios e exportando os resultados em diferentes formatos.
+
+👨‍💻 Autor
+Lucas Gonçalves Avelino da Silva
+
+---
+
+## ⚙️ Fluxo ETL
+
+### 1. Extract
+- Simulação de uma lista de usuários com `id`, `name` e `news` (inicialmente vazio).
+
+### 2. Transform
+- Geração de mensagens personalizadas para cada usuário, utilizando funções Python.
+
+### 3. Load
+- Exportação dos dados para:
+  - **CSV** → tabela com `id`, `name` e a primeira mensagem.
+  - **JSON** → estrutura completa com todas as mensagens.
+
+---
+
+## 📂 Estrutura do Repositório
+├── etl.py               # Script principal com o fluxo ETL
+├── usuarios.csv         # Arquivo gerado em formato CSV
+├── usuarios.json        # Arquivo gerado em formato JSON
+├── requirements.txt     # Dependências do projeto
+└── README.md            # Documentação do projeto
+
+---
+
+## ▶️ Como Executar
+
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/goncalvesz4r/projeto-etl.git
+   cd projeto-etl
+2. Instale as dependências 
+pip install -r requirements.txt
+3. Execute o script
+python etl.py
+4.Verifique os arquivos gerados:
+
+usuarios.csv
+
+usuarios.json
+
+📊 Exemplo de Saída
+CSV
+id	name	news
+1	João	João, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo.
+2	Maria	Maria, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo.
+

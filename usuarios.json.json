@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "João",
+    "news": [
+      "João, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Maria",
+    "news": [
+      "Maria, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Carlos",
+    "news": [
+      "Carlos, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ana",
+    "news": [
+      "Ana, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Pedro",
+    "news": [
+      "Pedro, investir com disciplina e planejamento é essencial para garantir um futuro tranquilo."
+    ]
+  }
+]
